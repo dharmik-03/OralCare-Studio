@@ -26,7 +26,7 @@ export default function DoctorPage() {
         <div className="container-x py-16 md:py-20">
           <div className="grid lg:grid-cols-5 gap-12">
             <Reveal className="lg:col-span-2">
-              <div className="card overflow-hidden sticky top-24">
+              <div className="card overflow-hidden lg:sticky lg:top-24">
                 <Img
                   src={doctor.image}
                   alt={doctor.name}
@@ -35,7 +35,7 @@ export default function DoctorPage() {
                 <div className="p-6">
                   <h2 className="font-display text-xl font-semibold text-primary-900">{doctor.name}</h2>
                   <p className="text-accent-600 font-medium text-sm mb-4">{doctor.degrees}</p>
-                  <div className="grid grid-cols-3 gap-2 text-center mb-5">
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-center mb-5">
                     {doctor.experience.map((e) => (
                       <div key={e.label} className="rounded-xl bg-slate-50 p-3">
                         <p className="font-bold text-primary-900">{e.value}</p>

@@ -55,7 +55,7 @@ export default function ServiceDetail() {
                 <p className="text-lg text-slate-600 leading-relaxed max-w-xl">
                   {service.short}
                 </p>
-                <div className="flex gap-3 mt-7">
+                <div className="flex flex-col sm:flex-row gap-3 mt-7">
                   <Link to="/appointment" className="btn btn-primary">
                     Book an Appointment
                   </Link>

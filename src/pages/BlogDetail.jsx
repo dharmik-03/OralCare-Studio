@@ -44,7 +44,7 @@ export default function BlogDetail() {
               {post.category}
             </span>
             <h1 className="text-3xl md:text-4xl font-bold text-primary-900 mb-4">{post.title}</h1>
-            <div className="flex items-center gap-4 text-sm text-slate-400">
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-400">
               <span>
                 Written by <span className="font-medium text-slate-600">Dr. Aarav Mehta</span>
               </span>

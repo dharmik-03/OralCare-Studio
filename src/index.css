@@ -40,11 +40,13 @@
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     background-color: #ffffff;
+    overflow-x: clip;
   }
   body {
     font-family: var(--font-sans);
     background-color: #ffffff;
     color: #1f2a37;
+    overflow-x: clip;
   }
   ::selection {
     background-color: #2f9393;

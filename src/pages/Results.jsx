@@ -31,7 +31,7 @@ export default function Results() {
                     <Img
                       src={c.image}
                       alt={c.title}
-                      className="w-full h-100 block"
+                      className="w-full aspect-[4/3] object-cover block"
                     />
                   </div>
 

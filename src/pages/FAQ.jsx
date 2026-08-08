@@ -81,7 +81,7 @@ export default function FAQ() {
                   Quick and honest answers — just ask.
                 </p>
               </div>
-              <div className="flex gap-3">
+              <div className="flex flex-col sm:flex-row gap-3">
                 <a href="tel:+917940000000" className="btn btn-teal">
                   <PhoneCall className="w-4 h-4" /> Call us
                 </a>
